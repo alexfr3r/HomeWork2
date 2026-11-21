@@ -1,0 +1,4 @@
+package practiceStatic;
+
+class Test {
+}
